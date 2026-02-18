@@ -1,0 +1,13 @@
+
+# Ignore data files
+*.csv
+data/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints
+
+# Ignore system files
+__pycache__/
+*.pyc
+.DS_Store
